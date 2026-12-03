@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Canvas Pan & Zoom</title>
+  <style>
+    canvas {
+      border: 1px solid black;
+      cursor: grab;
+    }
+  </style>
+</head>
+<body>
+
+<!-- 🎛 Buttons -->
+<button id="panBtn">Pan</button>
+<button id="rectBtn">Draw Rect</button>
+
+<canvas id="canvas" width="800" height="500"></canvas>
+
+<script>
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+//////////////////////////////////////////////////////////////
+// ✅ STEP 1: GLOBAL TRANSFORM STATE (PUT AT TOP)
+//////////////////////////////////////////////////////////////
+let zoom = 1;
+let offsetX = 0;
+let offsetY = 0;
+
+//////////////////////////////////////////////////////////////
+// ✅ STEP 2: STORE SHAPES IN WORLD COORDINATES
+//////////////////////////////////////////////////////////////
+let shapes = [];
+
+//////////////////////////////////////////////////////////////
+// ✅ MODE (for buttons)
+//////////////////////////////////////////////////////////////
+let mode = "pan";
+
+document.getElementById("panBtn").onclick = () => mode = "pan";
+document.getElementById("rectBtn").onclick = () => mode = "drawRect";
+
+//////////////////////////////////////////////////////////////
+// ✅ STEP 3: DRAW FUNCTION (ALWAYS USE THIS)
+//////////////////////////////////////////////////////////////
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  ctx.save();
+
+  // 🔥 APPLY TRANSFORM HERE
+  ctx.translate(offsetX, offsetY);
+  ctx.scale(zoom, zoom);
+
+  // draw all shapes
+  shapes.forEach(shape => {
+    if (shape.type === "rect") {
+      ctx.fillStyle = "skyblue";
+      ctx.fillRect(shape.x, shape.y, shape.w, shape.h);
+    }
+  });
+
+  ctx.restore();
+}
+
+//////////////////////////////////////////////////////////////
+// ✅ STEP 6: SCREEN → WORLD CONVERSION (VERY IMPORTANT)
+//////////////////////////////////////////////////////////////
+function screenToWorld(x, y) {
+  return {
+    x: (x - offsetX) / zoom,
+    y: (y - offsetY) / zoom
+  };
+}
+
+//////////////////////////////////////////////////////////////
+// ✅ STEP 5: PAN (DRAG BACKGROUND)
+//////////////////////////////////////////////////////////////
+let isDragging = false;
+let lastX = 0;
+let lastY = 0;
+
+canvas.addEventListener("mousedown", (e) => {
+  if (mode === "pan") {
+    isDragging = true;
+    lastX = e.clientX;
+    lastY = e.clientY;
+    canvas.style.cursor = "grabbing";
+  } else if (mode === "drawRect") {
+    // 🎯 DRAW SHAPE USING WORLD COORDS
+    const pos = screenToWorld(e.offsetX, e.offsetY);
+
+    shapes.push({
+      type: "rect",
+      x: pos.x,
+      y: pos.y,
+      w: 80,
+      h: 50
+    });
+
+    draw();
+  }
+});
+
+canvas.addEventListener("mousemove", (e) => {
+  if (!isDragging) return;
+
+  offsetX += e.clientX - lastX;
+  offsetY += e.clientY - lastY;
+
+  lastX = e.clientX;
+  lastY = e.clientY;
+
+  draw();
+});
+
+canvas.addEventListener("mouseup", () => {
+  isDragging = false;
+  canvas.style.cursor = "grab";
+});
+
+//////////////////////////////////////////////////////////////
+// ✅ STEP 4: ZOOM (MOUSE WHEEL)
+//////////////////////////////////////////////////////////////
+canvas.addEventListener("wheel", (e) => {
+  e.preventDefault();
+
+  const zoomFactor = 1.1;
+
+  if (e.deltaY < 0) zoom *= zoomFactor;
+  else zoom /= zoomFactor;
+
+  draw();
+});
+
+//////////////////////////////////////////////////////////////
+// INITIAL DRAW
+//////////////////////////////////////////////////////////////
+draw();
+
+</script>
+</body>
+</html>

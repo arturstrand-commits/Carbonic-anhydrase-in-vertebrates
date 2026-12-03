@@ -1,0 +1,566 @@
+
+        <html>
+        <head>
+        <style>
+
+        .mode-btn.active {
+            background: #2d6cdf;
+            color: white;
+            font-weight: bold;
+        }
+
+        canvas {
+    z-index: 10;
+}
+
+        .mode-btn {
+            position: relative;
+            z-index: 10001;
+        }
+
+        #modeIndicator {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 6px 10px;
+            border-radius: 6px;
+            font-family: monospace;
+            z-index: 10001;
+        }
+
+        body { font-family: monospace; }
+        .row { 
+            white-space: nowrap; 
+            line-height: 1.2; 
+            display: flex;              /* ← ADD */
+            align-items: flex-start;    /* ← ADD */
+        }
+        .column {
+            display: flex;              /* ← ADD */
+            flex-direction: column;     /* ← ADD */
+        }
+        .cell {
+        text-align: right;
+        }
+        .seq { margin-bottom: 5px; }  
+        .gene { display: inline-block; text-align: center; padding: 0 2px; vertical-align: top; }
+        .ca20 { color: blue; font-weight: bold; }
+        .coords { font-size: 8px; color: gray; }
+        .length { font-size: 8px; color: brown; }
+        .regions { font-size: 8px; max-width: 120px; overflow-x: auto; white-space: nowrap; }
+        .islands { font-size: 8px; max-width: 120px; overflow-x: auto; white-space: nowrap; color: green; }
+        .info { font-size: 8px; margin-bottom: 2px; }
+        </style>
+        </head>
+        <body>
+        <div class='seq'><b>Seq: 1713016608</b></div><div class='info'>Reference island: 1.0 | 1 pipe = 4178 bp</div><div class='row'><div class='column'><div class='row'><div style='font-size:24px; font-weight:bold;'>&#43;</div><div class='column'>
+                            <div class='cell'>
+                                
+                                <span class='gene'>
+                                    etv4
+                                    <div class='coords'>4198299-4205171</div>
+                                    <div class='length'>|x1 (6872 bp)</div>
+                                    <div class='regions'>ETS_PEA3_N, ETS</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x93
+                                <span class='gene'>
+                                    tbkbp1
+                                    <div class='coords'>4594929-4643750</div>
+                                    <div class='length'>|x11 (48821 bp)</div>
+                                    <div class='regions'>SMC_prok_B, TBD</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x7
+                                <span class='gene'>
+                                    tbx21
+                                    <div class='coords'>4675962-4693015</div>
+                                    <div class='length'>|x4 (17053 bp)</div>
+                                    <div class='regions'>T-box_TBX21, T-box_assoc</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x6
+                                <span class='gene'>
+                                    LOC115531723
+                                    <div class='coords'>4720463-4731380</div>
+                                    <div class='length'>|x2 (10917 bp)</div>
+                                    <div class='regions'>STKc_SBK1</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x7
+                                <span class='gene'>
+                                    LOC115531555
+                                    <div class='coords'>4761878-4768166</div>
+                                    <div class='length'>|x1 (6288 bp)</div>
+                                    <div class='regions'>None:cilia- and flagel...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    <span class='ca20'>LOC115531680</span>
+                                    <div class='coords'>4772791-4787159</div>
+                                    <div class='length'>|x3 (14368 bp)</div>
+                                    <div class='regions'>Carb_anhydrase, Carb_a...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x2
+                                <span class='gene'>
+                                    LOC115531196
+                                    <div class='coords'>4797647-4802160</div>
+                                    <div class='length'>|x1 (4513 bp)</div>
+                                    <div class='regions'>SCAN, PHA03247, ZnF_C2HC</div>
+                                </span>
+                            </div>
+                            
+                            <div class='cell'>
+                                
+                                <span class='gene'>
+                                    <span class='ca20'>LOC115531197</span>
+                                    <div class='coords'>4801961-4811659</div>
+                                    <div class='length'>|x2 (9698 bp)</div>
+                                    <div class='regions'>alpha_CA</div>
+                                </span>
+                            </div>
+                            </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x6
+                                <span class='gene'>
+                                    LOC115531202
+                                    <div class='coords'>4827313-4854750</div>
+                                    <div class='length'>|x6 (27437 bp)</div>
+                                    <div class='regions'>Tryp_SPc</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    LOC115531199
+                                    <div class='coords'>4856845-4867093</div>
+                                    <div class='length'>|x2 (10248 bp)</div>
+                                    <div class='regions'>Tryp_SPc</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    vkorc1
+                                    <div class='coords'>4875311-4878771</div>
+                                    <div class='length'>|x1 (3460 bp)</div>
+                                    <div class='regions'>VKOR_euk</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x28
+                                <span class='gene'>
+                                    sox8a
+                                    <div class='coords'>4998793-5002184</div>
+                                    <div class='length'>|x1 (3391 bp)</div>
+                                    <div class='regions'>Sox_N, HMG-box_SoxE</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x7
+                                <span class='gene'>
+                                    cox19
+                                    <div class='coords'>5033083-5033929</div>
+                                    <div class='length'>|x1 (846 bp)</div>
+                                    <div class='regions'>CHCH</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div></div><div class='row'><div style='font-size:24px; font-weight:bold;'>&#8722;</div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                
+                                <span class='gene'>
+                                    LOC115531431
+                                    <div class='coords'>4205283-4223193</div>
+                                    <div class='length'>|x4 (17910 bp)</div>
+                                    <div class='regions'>GH2-like_DHX8, S1_DHX8...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    LOC115531430
+                                    <div class='coords'>4223907-4236293</div>
+                                    <div class='length'>|x2 (12386 bp)</div>
+                                    <div class='regions'>GH2-like_DHX8, S1_DHX8...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    LOC115531432
+                                    <div class='coords'>4240994-4367676</div>
+                                    <div class='length'>|x30 (126682 bp)</div>
+                                    <div class='regions'>NR_DBD_TR, NR_LBD_TR</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x7
+                                <span class='gene'>
+                                    LOC115531152
+                                    <div class='coords'>4400983-4410780</div>
+                                    <div class='length'>|x2 (9797 bp)</div>
+                                    <div class='regions'>ORMDL</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x22
+                                <span class='gene'>
+                                    myo1d
+                                    <div class='coords'>4506430-4579729</div>
+                                    <div class='length'>|x17 (73299 bp)</div>
+                                    <div class='regions'>MYSc_Myo1, Myosin_TH1</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    pdk2a
+                                    <div class='coords'>4582366-4592098</div>
+                                    <div class='length'>|x2 (9732 bp)</div>
+                                    <div class='regions'>BCDHK_Adom3, HATPase_P...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x24
+                                <span class='gene'>
+                                    osbpl7
+                                    <div class='coords'>4694556-4711169</div>
+                                    <div class='length'>|x3 (16613 bp)</div>
+                                    <div class='regions'>PH_ORP3_ORP6_ORP7, Rep...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    LOC115531453
+                                    <div class='coords'>4711682-4718777</div>
+                                    <div class='length'>|x1 (7095 bp)</div>
+                                    <div class='regions'>Rossmann-fold NAD(P)(+...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x20
+                                <span class='gene'>
+                                    LOC115531203
+                                    <div class='coords'>4804669-4807390</div>
+                                    <div class='length'>|x1 (2721 bp)</div>
+                                    <div class='regions'>None:uncharacterized L...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    mmp25b
+                                    <div class='coords'>4811852-4828105</div>
+                                    <div class='length'>|x3 (16253 bp)</div>
+                                    <div class='regions'>PG_binding_1, Peptidas...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    LOC115531200
+                                    <div class='coords'>4831432-4841851</div>
+                                    <div class='length'>|x2 (10419 bp)</div>
+                                    <div class='regions'>Homeodomain</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x3
+                                <span class='gene'>
+                                    LOC115531204
+                                    <div class='coords'>4854615-4865742</div>
+                                    <div class='length'>|x2 (11127 bp)</div>
+                                    <div class='regions'>None:uncharacterized L...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    mapk7
+                                    <div class='coords'>4866894-4874857</div>
+                                    <div class='length'>|x1 (7963 bp)</div>
+                                    <div class='regions'>STKc_ERK5</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x3
+                                <span class='gene'>
+                                    mrtfab
+                                    <div class='coords'>4887432-4929532</div>
+                                    <div class='length'>|x10 (42100 bp)</div>
+                                    <div class='regions'>RPEL, RPEL, RPEL, PLN0...</div>
+                                </span>
+                            </div>
+                            
+                            <div class='cell'>
+                                
+                                <span class='gene'>
+                                    LOC115531581
+                                    <div class='coords'>4926567-4982341</div>
+                                    <div class='length'>|x13 (55774 bp)</div>
+                                    <div class='regions'>P-loop containing Nucl...</div>
+                                </span>
+                            </div>
+                            </div><div class='column'>
+                            <div class='cell'>
+                                |x13
+                                <span class='gene'>
+                                    lmf1
+                                    <div class='coords'>4985098-4998229</div>
+                                    <div class='length'>|x3 (13131 bp)</div>
+                                    <div class='regions'>LMF1</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div><div class='column'>
+                            <div class='cell'>
+                                |x1
+                                <span class='gene'>
+                                    LOC115531496
+                                    <div class='coords'>5003809-5032612</div>
+                                    <div class='length'>|x6 (28803 bp)</div>
+                                    <div class='regions'>ArfGap, PH1_ADAP, PH2_...</div>
+                                </span>
+                            </div>
+                            <div class='cell'></div></div><div class='column'>
+                                                        <div class='cell'>
+                                                            <span class='gene' style='visibility:hidden'>
+                                                                |x00 LOC000000000
+                                                                <div class='coords'>000-000</div>
+                                                                <div class='length'>|x1</div>
+                                                            </span>
+                                                        </div>
+                                                    </div></div></div></div></body></html>

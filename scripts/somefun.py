@@ -1,0 +1,2 @@
+def somefun():
+return 'hei'

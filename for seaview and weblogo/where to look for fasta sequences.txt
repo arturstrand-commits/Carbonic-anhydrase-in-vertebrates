@@ -1,0 +1,8 @@
+Mammalia_CA_sequences.fasta
+Aves_CA_sequences.fasta
+Actinopterygii_CA_sequences(excluded all ca20).fasta
+Actinopterygii_CA20_final aligned by clustalo, and then cut by CA2.fasta
+other_Sauria_CA_sequences.fasta
+other_Chondrichthyes_CA_sequences.fasta
+Amphibia_CA_sequences.fasta
+other_other_CA_sequences.fasta

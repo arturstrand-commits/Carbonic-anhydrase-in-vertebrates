@@ -1,0 +1,2 @@
+>Protopterus_annectens__carbonic_anhydrase_6_like__XP_043919531_1__LOC122795010
+>Latimeria_chalumnae__carbonic_anhydrase_6__XP_005986136_1__CA6

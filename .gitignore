@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python technical files
+__pycache__/
+*.py[cod]
+
+# Jupyter automatic checkpoints
+.ipynb_checkpoints/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+.~lock.*
+
+# Installed software packages
+*.deb

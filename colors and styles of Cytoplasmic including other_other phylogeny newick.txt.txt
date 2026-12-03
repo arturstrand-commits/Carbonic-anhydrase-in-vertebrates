@@ -1,0 +1,7 @@
+TREE_COLORS
+SEPARATOR TAB
+DATA
+Polypterus_senegalus__carbonic_anhydrase_like__XP_039610239_1__LOC120530124	branch	rgb(255, 0, 0)	normal	2
+Protopterus_annectens__carbonic_anhydrase_like__XP_043921923_1__LOC122797169	branch	rgb(204, 0, 0)	normal	2
+Lethenteron_reissneri__carbonic_anhydrase_2_like__XP_061429489_1__LOC133356013	branch	rgb(204, 0, 0)	normal	2
+Protopterus_annectens__carbonic_anhydrase_1_like__XP_043921922_1__LOC122797168	branch	rgb(255, 0, 0)	normal	3.6

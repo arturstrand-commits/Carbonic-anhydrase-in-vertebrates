@@ -1,0 +1,34 @@
+TREE_COLORS
+SEPARATOR TAB
+DATA
+Spea_bombifrons__carbonic_anhydrase_related_protein_10_like__XP_053308141_1__LOC128470300	branch	rgb(0, 0, 255)	normal	1
+Xenopus_tropicalis__carbonic_anhydrase_related_protein_10__XP_002938168_2__ca11	branch	rgb(0, 0, 255)	normal	1
+Xenopus_laevis__carbonic_anhydrase_related_protein_10__XP_041425444_1__ca11_L	branch	rgb(0, 0, 255)	normal	1
+Anomaloglossus_baeobatrachus__carbonic_anhydrase_related_protein_10_like__XP_075185388_1__LOC142257156	branch	rgb(0, 0, 255)	normal	1
+Rhinoderma_darwinii__carbonic_anhydrase_related_protein_10_like__XP_075695001_1__LOC142661486	branch	rgb(0, 0, 255)	normal	1
+Leptodactylus_fuscus__carbonic_anhydrase_related_protein_11__XP_075132900_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Engystomops_pustulosus__carbonic_anhydrase_related_protein_11__XP_071966609_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Bufo_gargarizans__carbonic_anhydrase_related_protein_10_like__XP_044134040_1__LOC122926661	branch	rgb(0, 0, 255)	normal	1
+Bufo_bufo__carbonic_anhydrase_related_protein_10_like__XP_040290353_1__LOC121002823	branch	rgb(0, 0, 255)	normal	1
+Hyla_sarda__carbonic_anhydrase_related_protein_10_like__XP_056400438_1__LOC130294530	branch	rgb(0, 0, 255)	normal	1
+Dendropsophus_ebraccatus__carbonic_anhydrase_related_protein_10_like__XP_069803949_1__LOC138769406	branch	rgb(0, 0, 255)	normal	1
+Eleutherodactylus_coqui__carbonic_anhydrase_related_protein_11__XP_066461857_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Phyllobates_terribilis__carbonic_anhydrase_related_protein_11__XP_073513863_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Dendrobates_tinctorius__carbonic_anhydrase_related_protein_11__XP_073408199_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Ranitomeya_imitator__carbonic_anhydrase_related_protein_10_like__XP_069596941_1__LOC138650953	branch	rgb(0, 0, 255)	normal	1
+Pseudophryne_corroboree__carbonic_anhydrase_related_protein_11__XP_063798808_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Mixophyes_fleayi__carbonic_anhydrase_related_protein_10_like__XP_075047338_1__LOC142107669	branch	rgb(0, 0, 255)	normal	1
+Pyxicephalus_adspersus__carbonic_anhydrase_related_protein_11__XP_072282597_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Aquarana_catesbeiana__carbonic_anhydrase_related_protein_10_like__XP_073458795_1__LOC141110908	branch	rgb(0, 0, 255)	normal	1
+Rana_temporaria__carbonic_anhydrase_related_protein_10_like__XP_040181578_1__LOC120915267	branch	rgb(0, 0, 255)	normal	1
+Nanorana_parkeri__PREDICTED__carbonic_anhydrase_related_protein_10_like__XP_018409894_1__LOC108785342	branch	rgb(0, 0, 255)	normal	1
+Hyperolius_riggenbachi__carbonic_anhydrase_related_protein_10_like__XP_068097171_1__LOC137521606	branch	rgb(0, 0, 255)	normal	1
+Bombina_bombina__carbonic_anhydrase_related_protein_10_like__partial__XP_053547005_1__LOC128638900	branch	rgb(0, 0, 255)	normal	1
+Pelobates_fuscus__carbonic_anhydrase_related_protein_10_like__XP_063291631_1__LOC134576878	branch	rgb(0, 0, 255)	normal	1
+Xenopus_laevis__carbonic_anhydrase_related_protein_10__XP_041427493_1__ca11_S	branch	rgb(0, 0, 255)	normal	1
+Ascaphus_truei__carbonic_anhydrase_related_protein_11__XP_075461431_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Ambystoma_mexicanum__carbonic_anhydrase_related_protein_11__XP_069463135_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Pleurodeles_waltl__carbonic_anhydrase_related_protein_11__XP_069056735_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Rhinatrema_bivittatum__carbonic_anhydrase_related_protein_11__XP_029440298_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Geotrypetes_seraphini__carbonic_anhydrase_related_protein_11__XP_033817982_1__CA11	branch	rgb(0, 0, 255)	normal	1
+Microcaecilia_unicolor__LOW_QUALITY_PROTEIN__carbonic_anhydrase_related_protein_11__XP_030053651_1__CA11	branch	rgb(0, 0, 255)	normal	1

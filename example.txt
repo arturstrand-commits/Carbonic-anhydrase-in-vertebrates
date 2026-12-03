@@ -1,0 +1,43 @@
+                                     C->                                                           +*Polypterus_senegalus__carbonic_anhydrase_4_like__XP_039598501_1__________gene_name_LOC120519690
+                            +----------------------------------------------------------------------|
+                            |                                                                      +--Erpetoichthys_calabaricus__carbonic_anhydrase_4_like__XP_028671477_2__________gene_name_LOC114662252
+              +-------Polypteridae
+              |             |      D->          +--Polypterus_senegalus__carbonic_anhydrase_7_like__XP_039620927_1__________gene_name_LOC120536594
+              |             +-------------------|
+              |                                 +-Erpetoichthys_calabaricus__ca20d_CA4_carbonic_anhydrase_4_like__XP_028670747_2__________gene_name_LOC114661738
+Actinopterygii+
+              |                     +--------Amia_calva__carbonic_anhydrase_4_like__XP_066579258_1__________gene_name_LOC136768795
+              |                 +---|
+              |                 |   +---------------------Amia_calva__carbonic_anhydrase_4_like__XP_066577169_1__________gene_name_LOC136767298
+              +-------------+-Holostei
+                            |   |            +*Lepisosteus_oculatus__uncharacterized_protein__XP_069044348_1__________gene_name_LOC138238199_1_
+                            |   +------------|
+                            |                | +*Lepisosteus_oculatus__uncharacterized_protein__XP_069044348_1__________gene_name_LOC138238199_2_
+                            |                +*|
+                            |                  | +*Lepisosteus_oculatus__carbonic_anhydrase_4_like__XP_069044563_1__________gene_name_LOC138238285
+                            |                  +*|
+                            |                    +*Lepisosteus_oculatus__carbonic_anhydrase_4_like__XP_069044562_1__________gene_name_LOC138238284
+                            |
+                         ^  |                                                                                +-Polyodon_spathula__ca20c_CA4_carbonic_anhydrase_4_like__XP_041092700_1__________gene_name_LOC121305223
+                         |  |                                                               +----------------|
+                         A  |                                                               |                +---------Acipenser_ruthenus__carbonic_anhydrase_4_like__XP_033852873_2__________gene_name_LOC117398001
+                            |                                                           +---|
+                         ^Holostei    Holostei->>  B->                                  |   |                   +---Acipenser_ruthenus__ca20d_CA3_putative_carbonic_anhydrase_3__XP_033880073_3__________gene_name_LOC117414434
+                      Actinopteri     Polypteridae->>                                   |   +-------------------|
+                            +-----------------------------------------------------------|                       +-----Polyodon_spathula__carbonic_anhydrase_4_like__XP_041094661_1__________gene_name_LOC121306799
+                                                                                        |
+                                                                                        |               +*Lepisosteus_oculatus__carbonic_anhydrase_4_like__XP_069044064_1__________gene_name_LOC102684040
+                                                                                        +---------------|
+                                                                                                        | +--Lepisosteus_oculatus__carbonic_anhydrase_4_like__XP_069054333_1__________gene_name_LOC138242676
+                                                                                                        +*|
+                                                                                                          | +*Lepisosteus_oculatus__carbonic_anhydrase_4_like__XP_069054840_1__________gene_name_LOC138243217
+                                                                                                          +*|
+                                                                                                            | +Lepisosteus_oculatus__carbonic_anhydrase_4_like__XP_069054370_1__________gene_name_LOC138242711
+Should CDA line be grey                                                                                     +*|
+and B line blue? Or CDB                                                                                       | +*Lepisosteus_oculatus__carbonic_anhydrase_4_like__XP_069054834_1__________gene_name_LOC138243211
+grey and A line blue?                                                                                         +*|
+       Does blast know?                     Judging by distance CDA grey & B blue                               +*Lepisosteus_oculatus__carbonic_anhydrase_4_like__XP_069054828_1__________gene_name_LOC138243207
+
+
+
+
