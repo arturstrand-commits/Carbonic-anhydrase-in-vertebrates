@@ -1,12 +1,12 @@
 questionable proteins
-Node: Paralichthys olivaceus
-Node: Acanthopagrus latus
-Node: Astatotilapia calliptera
-Node: Maylandia zebra LOC143419999 pseudo
+Node: Paralichthys olivaceus (Percomorphaceae, Carangaria, Pleuronectoidei)
+Node: Acanthopagrus latus (Acanthomorphata, Percomorphaceae, Eupercaria, Sparidae)
+Node: Astatotilapia calliptera (Percomorphaceae, Ovalentaria, Cichlidae)
+Node: Maylandia zebra LOC143419999 pseudogene
 Node: Entelurus aequoreus LOC133655547 pseudogene
 Node: Salmo trutta LOC115156449 pseudogene
 Node: Xyrauchen texanus III LOC127633335 pseudogene
-Node: Danio rerio
+Node: Danio rerio (Otomorpha, Otophysi, Cypriniformes)
 Node: Sardina pilchardus 778 III
 
 >Paralichthys_olivaceus__ca20c_uncharacterized__XP_019962610.2___________gene_name:LOC109642324(1)_??????
