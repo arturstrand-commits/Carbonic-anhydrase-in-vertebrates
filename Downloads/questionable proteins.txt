@@ -2,6 +2,7 @@ questionable proteins
 Node: Paralichthys olivaceus (Percomorphaceae, Carangaria, Pleuronectoidei)
 Node: Acanthopagrus latus (Acanthomorphata, Percomorphaceae, Eupercaria, Sparidae)
 Node: Astatotilapia calliptera (Percomorphaceae, Ovalentaria, Cichlidae)
+Node: Pelmatolapia mariae (Ovalentaria, Cichlidae, Pseudocrenilabrinae) LOC134632964 ? LOC134632965 pseudogene
 Node: Maylandia zebra LOC143419999 pseudogene (Ovalentaria, Cichlidae, Pseudocrenilabrinae)
 Node: Entelurus aequoreus LOC133655547 pseudogene (Percomorphaceae, Syngnathiformes)
 Node: Salmo trutta LOC115156449 pseudogene (Clupeocephala, Protacanthopterygii)
@@ -9,6 +10,15 @@ Node: Xyrauchen texanus III LOC127633335 pseudogene (Otophysi, Cypriniformes, Ca
 Node: Danio rerio (Otomorpha, Otophysi, Cypriniformes)
 Node: Sardina pilchardus 778 III (Otomorpha, Clupeiformes)
 
+>Pelmatolapia_mariae__ca20b_CA4_carbonic_anhydrase_4-like__XP_063337913.1__________gene_name:LOC134632964_??????
+QPIAWCY----HLPSCN--DTAWPT-ISSQNCNG--SRQ---SPIDIVSASA--TPNDNL
+SEFTFVKYDDTSAMTSIEN-TGN-------------------------------------
+-----------TV-KVT--FKS-G-VKISGGDLS-EQYDSLQFHLHWGNGSF--------
+------------------------------------------------VPGSEHTVDGKR
+YPMELHIVNSKSSYNGNT--NLAVNDSTGLAALGFFIE----------------------
+----------VMPGISTGQPQSWRNLTSYLANI-TEK-GQ-KV---------SI---AA-
+GFSLDDLLVGVDRTKYYRYLGSLTTPSCSEAVVWTIFKEPIKVSKDLIDL--FSTTLHFN
+-D-SMSQLMT-NVYRSLQPA--QQVWTQSI
 >Paralichthys_olivaceus__ca20c_uncharacterized__XP_019962610.2___________gene_name:LOC109642324(1)_??????
 GSDWCYTGCAHSPTHWGDISSSFCRGQRQSPIDIDTSHVQRDPNLLDFTFKNFSSQDVLK
 SITNNGHTVVCLLKDNEVEVSGGGLNGTYSTLQFHFHWGDTAHHPGSEHTIDKLRYPVEM
