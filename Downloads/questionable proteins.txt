@@ -10,6 +10,15 @@ Node: Xyrauchen texanus III LOC127633335 pseudogene (Otophysi, Cypriniformes, Ca
 Node: Danio rerio (Otomorpha, Otophysi, Cypriniformes)
 Node: Sardina pilchardus 778 III (Otomorpha, Clupeiformes)
 
+>Xyrauchen_texanus__ca20a_uncharacterized_protein_LOC127633337__XP_051968334.1__________gene_name:LOC127633337(2)_??????
+---------------------------------G--SRQ---SPIDIVTANV--QANPKL
+TTFNFTGFDDNSTFLTIAN-SAN-------------------------------------
+-----------SV-VVN--LDG-DTMAVEGGDLP-GLYNSVSFHLHWGNGSS--------
+------------------------------------------------GPGSEHTVDGKQ
+YPMELHIVNVHSKYNGSVKAALDANDATGLAVLGFFIE----------------------
+------------GTNDTSKTKSWKILTSYLSNI-TNA-GQATS---------DI---MY-
+QITMDSLLENVDRTKYYRYQGSLTTPSCNEVVIWTVFKDTIKVSHELISL--FSSTVYLS
+NT-SPQMLIT-NNFRGVQSLNSRVVTS---
 >Pelmatolapia_mariae__ca20b_CA4_carbonic_anhydrase_4-like__XP_063337913.1__________gene_name:LOC134632964_??????
 QPIAWCY----HLPSCN--DTAWPT-ISSQNCNG--SRQ---SPIDIVSASA--TPNDNL
 SEFTFVKYDDTSAMTSIEN-TGN-------------------------------------
